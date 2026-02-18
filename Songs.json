@@ -1,0 +1,56 @@
+{
+    "songs":[
+        {
+            "audio":"/aitel.mp3",
+            "image":"/airtel.jpg",
+            "name":"Airtel,AirtelTeam,A.R Rahman.",
+            "composer":"A.R rahman"
+        },{
+            "audio":"/dolby.mp3",
+            "image":"/dolby.jpg",
+            "name":"Dolby,DolbyTeam.",
+            "composer":"DolbyTeam"
+            
+        },{
+            "audio":"/music.mp3",
+            "image":"/dolby1.jpg",
+            "name":"Music,DolbyDuo.",
+            "composer":"MusicDj"
+        },{
+            "audio":"/billiejean.mp3",
+            "image":"/billiejean.jpeg",
+            "name":"Billie Jean,Michael Jackon.",
+            "composer":"Michael Jackon"
+        },{
+            "audio":"/beatit.mp3",
+            "image":"/beatit.jpeg",
+            "name":"Beat it,Michael Jackon.",
+            "composer":"Michael Jackon"
+        },{
+            "audio":"/smoothcriminal.mp3",
+            "image":"/smooth.jpg",
+            "name":"Smooth Criminal,Michael Jackon.",
+            "composer":"Michael Jackon"
+        },{
+            "audio":"/theydontcareus.mp3",
+            "image":"/careabout.jpeg",
+            "name":"TheyDon'tAboutUs,Michael Jackon.",
+            "composer":"Michael Jackon"
+        },{
+            "audio":"/shapeofu.mp3",
+            "image":"/edsheeran.jpg",
+            "name":"Shape of U,Ed-Shareen.",
+            "composer":"Ed-Shareen"
+        },{
+            "audio":"/onthefloor.mp3",
+            "image":"/lopez.webp",
+            "name":"OntheFloor,Jennipher Lopez.",
+            "composer":"Jennipher Lopez"
+        },{
+            "audio":"/chericheri.mp3",
+            "image":"/talking.jpg",
+            "name":"CheriCheriLady,Modern Talking.",
+            "composer":"Modern Talking"
+        }
+    ]
+}
